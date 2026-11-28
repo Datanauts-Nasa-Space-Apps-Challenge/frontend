@@ -19,6 +19,7 @@ export function GlobeView() {
         <footer>
           <p>{sites.length} sites</p>
           <p>Click a name, or descend into the grid.</p>
+          <p className="credit">NASA’s Goddard Space Flight Center</p>
         </footer>
       </div>
     </div>
